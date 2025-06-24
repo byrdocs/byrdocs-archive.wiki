@@ -1,1 +1,1 @@
-Welcome to the byrdocs-archive wiki!
+See [CONTRIBUTING.md](https://github.com/byrdocs/byrdocs-archive/blob/master/CONTRIBUTING.md).
